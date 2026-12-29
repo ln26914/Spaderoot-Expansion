@@ -19,8 +19,22 @@ bin/
 .DS_Store
 Thumbs.db
 
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.classpath
+.project
+.settings/
+*.launch
+
 # Misc
 *.log
 *.jar
 !gradle/wrapper/gradle-wrapper.jar
 local.properties
+
+#Caches
+src/generated/**/.cache/
