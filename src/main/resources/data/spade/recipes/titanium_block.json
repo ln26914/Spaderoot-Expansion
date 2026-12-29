@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "key": {
+    "#": {
+      "tag": "spade:ingots/titanium"
+    }
+  },
+  "result": {
+    "item": "spade:titanium_block"
+  }
+}

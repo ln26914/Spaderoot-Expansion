@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "spade:end_dirt",
+    "spade:coarse_end_dirt",
+    "spade:end_farmland"
+  ]
+}

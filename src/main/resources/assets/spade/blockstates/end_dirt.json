@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "spade:block/end_dirt"
+    }
+  }
+}

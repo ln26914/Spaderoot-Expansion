@@ -1,0 +1,9 @@
+{
+  "block.spade.end_dirt": "End Dirt",
+  "block.spade.coarse_end_dirt": "Coarse End Dirt",
+  "block.spade.end_farmland": "End Farmland",
+  "block.spade.titanium_block": "End Titanium Block",
+  "item.spade.titanium_ingot": "End Titanium Ingot",
+  "item.spade.raw_titanium": "Raw End Titanium",
+  "item.spade.copper_nugget": "Copper Nugget"
+}

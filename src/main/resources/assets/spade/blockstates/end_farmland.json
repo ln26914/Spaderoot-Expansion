@@ -1,0 +1,28 @@
+{
+  "variants": {
+    "moisture=0": {
+      "model": "spade:block/end_farmland"
+    },
+    "moisture=1": {
+      "model": "spade:block/end_farmland"
+    },
+    "moisture=2": {
+      "model": "spade:block/end_farmland"
+    },
+    "moisture=3": {
+      "model": "spade:block/end_farmland"
+    },
+    "moisture=4": {
+      "model": "spade:block/end_farmland"
+    },
+    "moisture=5": {
+      "model": "spade:block/end_farmland"
+    },
+    "moisture=6": {
+      "model": "spade:block/end_farmland"
+    },
+    "moisture=7": {
+      "model": "spade:block/end_farmland_moist"
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "spade:titanium_block"
+    }
+  ],
+  "result": {
+    "item": "spade:titanium_ingot",
+    "count": 9
+  }
+}
